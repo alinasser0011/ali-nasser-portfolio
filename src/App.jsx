@@ -88,7 +88,7 @@ export default function Portfolio() {
             transition={{ delay: 0.2 }}
             className="text-5xl md:text-7xl font-black leading-tight mb-6"
           >
-            Ali Nasser
+            Ali soliman  Nasser
           </motion.h2>
 
           <h3 className="text-2xl text-gray-300 mb-6">Full Stack Developer</h3>
@@ -108,7 +108,7 @@ export default function Portfolio() {
 
             {/* CV Download */}
             <a
-              href="/New Text Document.txt"
+              href="/cv.pdf"
               download
               className="px-5 py-3 rounded-xl border border-white/20 hover:border-cyan-400"
             >
